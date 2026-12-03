@@ -1,0 +1,5 @@
+google-cloud-bigquery==3.19.0
+functions-framework==3.*
+
+paho-mqtt==2.0.0
+
